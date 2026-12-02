@@ -1620,6 +1620,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "neurorust-rox"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "rox-agent",
+ "rox-api",
+ "rox-bridge",
+ "rox-buffer",
+ "rox-cli",
+ "rox-codec",
+ "rox-core",
+ "rox-guard",
+ "rox-log",
+ "rox-protocol",
+ "rox-replay",
+ "rox-transport",
+ "tokio",
+ "tracing",
+ "tracing-subscriber",
+]
+
+[[package]]
 name = "nom"
 version = "7.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2106,29 +2129,6 @@ dependencies = [
  "tower 0.4.13",
  "tower-http",
  "tracing",
-]
-
-[[package]]
-name = "rox-bin"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "clap",
- "rox-agent",
- "rox-api",
- "rox-bridge",
- "rox-buffer",
- "rox-cli",
- "rox-codec",
- "rox-core",
- "rox-guard",
- "rox-log",
- "rox-protocol",
- "rox-replay",
- "rox-transport",
- "tokio",
- "tracing",
- "tracing-subscriber",
 ]
 
 [[package]]

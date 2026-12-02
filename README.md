@@ -1,11 +1,12 @@
 <p align="center">
   <img src="https://img.shields.io/badge/language-Rust-orange?style=flat-square&logo=rust" alt="Rust" />
   <img src="https://img.shields.io/badge/status-Active%20Development-brightgreen?style=flat-square" alt="Status" />
-  <img src="https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square" alt="License" />
-  <img src="https://img.shields.io/github/stars/routinecrew/ROX?style=flat-square" alt="Stars" />
+  <img src="https://img.shields.io/badge/License-FSL--1.1--ALv2-orange?style=flat-square" alt="License" />
+  <img src="https://img.shields.io/github/stars/routinecrew/neurorust-rox?style=flat-square" alt="Stars" />
 </p>
 
-<h1 align="center">ROX</h1>
+<h1 align="center">NeuroRust ROX</h1>
+<p align="center">Part of the <b>NeuroRust</b> family by RoutineCrew</p>
 <h3 align="center">Intelligent Nerve System for Robotics</h3>
 
 <p align="center">
@@ -91,7 +92,7 @@ rox (unified entry crate with feature flags)
 
 ```bash
 # Clone
-git clone https://github.com/routinecrew/ROX.git
+git clone https://github.com/routinecrew/neurorust-rox.git
 cd ROX
 
 # Build
@@ -418,7 +419,19 @@ ROX stands on the shoulders of giants:
 
 <p align="center">
   <b>ROX</b> — Because your robot deserves a nervous system that thinks.<br/><br/>
-  <a href="https://github.com/routinecrew/ROX">GitHub</a> ·
-  <a href="https://github.com/routinecrew/ROX/blob/main/Rox_System_Design.md">Design Document</a> ·
-  <a href="https://github.com/routinecrew/ROX/issues">Issues</a>
+  <a href="https://github.com/routinecrew/neurorust-rox">GitHub</a> ·
+  <a href="https://github.com/routinecrew/neurorust-rox/blob/main/Rox_System_Design.md">Design Document</a> ·
+  <a href="https://github.com/routinecrew/neurorust-rox/issues">Issues</a>
 </p>
+
+---
+
+## License
+
+[Functional Source License 1.1, Apache 2.0 Future License (FSL-1.1-ALv2)](LICENSE.md)
+
+- You may use, copy, modify and redistribute this software for any purpose **other than a Competing Use** — internal use, non-commercial education and research, and professional services to licensees are all permitted.
+- A **Competing Use** is making the software available to others in a commercial product or service that substitutes for it or offers substantially similar functionality.
+- Each version automatically becomes available under the Apache License 2.0 two years after it is released.
+- Code published before this license change remains under the license it was published with.
+- For commercial licensing, contact RoutineCrew.
